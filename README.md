@@ -114,3 +114,12 @@ The portable Google Colab notebook, backend bundle, and result snapshot are grou
 ##  License & Context
 
 Academic thesis project for Isabela State University. The comparison baseline ("EduChat", standard RAG) and RAGAS evaluation results are documented in the accompanying thesis.
+
+## Research & Design Contributions
+
+- **RAG Architecture Design**: Contributed to the design of the Agentic Hybrid RAG pipeline, from intent triage to hybrid retrieval, relevance grading, and grounded generation.
+- **Frontend Design**: Contributed to the design of the chatbot's user interface and student chat experience.
+- **Research**: Helped research RAG approaches, hybrid retrieval, and evaluation methods used to guide the system.
+- **Documentation**: Helped write the project documentation for the repository and the thesis.
+
+Co-developed with Z-fikazo369.
